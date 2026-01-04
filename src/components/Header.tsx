@@ -19,6 +19,13 @@ export function Header() {
     { name: 'Hampers', href: isHome ? '#hampers' : '/#hampers', isHash: isHome, icon: <Package className="h-4 w-4" /> },
     { name: 'Valentine Special', href: isHome ? '#valentine' : '/#valentine', isHash: isHome, icon: <HeartIcon className="h-4 w-4 text-primary" /> },
     { name: 'Track Order', href: '/track-order', isHash: false, icon: <Truck className="h-4 w-4" /> },
+   {
+  name: "Portfolio",
+  link: "https://candid-frangipane-7ede6e.netlify.app/",
+  isHash: false,
+  icon: <Truck className="h-4 w-4" />,
+}
+
   ];
 
   return (
