@@ -15,16 +15,17 @@ export function Header() {
 
   const navLinks = [
     { name: 'Home', href: isHome ? '#home' : '/', isHash: isHome, icon: <Home className="h-4 w-4" /> },
+     {
+    name: 'Portfolio',
+    href: 'https://candid-frangipane-7ede6e.netlify.app/',
+    isExternal: true,
+    icon: <User className="h-4 w-4" />,
+  },
     { name: 'Products', href: isHome ? '#products' : '/#products', isHash: isHome, icon: <Gift className="h-4 w-4" /> },
     { name: 'Hampers', href: isHome ? '#hampers' : '/#hampers', isHash: isHome, icon: <Package className="h-4 w-4" /> },
     { name: 'Valentine Special', href: isHome ? '#valentine' : '/#valentine', isHash: isHome, icon: <HeartIcon className="h-4 w-4 text-primary" /> },
     { name: 'Track Order', href: '/track-order', isHash: false, icon: <Truck className="h-4 w-4" /> },
-   {
-  name: "Portfolio",
-  link: "https://candid-frangipane-7ede6e.netlify.app/",
-  isHash: false,
-  icon: <Truck className="h-4 w-4" />,
-}
+  
 
   ];
 
